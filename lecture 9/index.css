@@ -1,0 +1,44 @@
+#ritik{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-shadow: -1px 1px 5px red;
+    
+}
+#ritik1{
+    font-size: 10px;
+}
+p{
+    font-size: 30px;
+    font-weight: bolder;
+}
+#ritik2{
+    font-style: italic;    
+    font-variant: small-caps;
+}
+em{
+    font-style: normal;
+}
+#ritik3{
+    line-height: 2;
+    font-style: italic;
+    letter-spacing: 3px;
+    word-spacing: 30px;
+}
+#ritik4{
+    text-align: center;  /* kyunki ye inline tag puri line cover karta hai */
+    border: 1px solid red;
+}
+span{
+    font-style: normal;
+    text-align: center;  /* kynki span puri line cover nahi karta */
+    border: 1px solid red;
+    text-decoration: underline wavy;
+    text-transform: capitalize;
+}
+#color{
+    color: blue; /* ye best nahi hai */
+    color:  #ff0000 ;/* ye best hai */
+    color: rgb(255, 0,0);
+    color: rgba(64, 0, 255, 0.4);
+    background-color: rgb(216, 150, 150);
+
+}
