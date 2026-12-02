@@ -1,0 +1,48 @@
+h1{
+    /* background-color: rgb(157, 237, 237); */
+    font-size: 100px;
+}
+#wrapper{
+    /* background: linear-gradient( to left, red, blue); */
+    /* background: linear-gradient(45deg ,red ,blue, yellow, pink, green); */
+
+    /* background: radial-gradient(circle,red,green); */
+    /* background: conic-gradient(red, yellow, green); */
+
+    /*background-image: url(https://i0.wp.com/picjumbo.com/wp-content/uploads/sunset-wallpaper-free-image.jpeg?h=800&quality=80);
+    border: 1px solid black;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover; */
+
+    border-width: 20px;
+    border-style: solid;
+    border-color: red;
+
+    border: 5px solid blue;
+
+    border-radius: 10%;
+    border-top-left-radius: 0%;
+
+    /* padding: 10%; */
+    /* padding: top right bottom left; */
+
+    border: 1px solid red;
+    padding: 0 0 40px 40px;
+
+    height: 500px;
+}
+#batman{
+    border: 1px solid red;
+    /* margin: auto ; */
+    text-align: center;
+}
+#ironman{
+    border: 1px solid red;
+    width: 100px;
+    margin: auto;
+}
+span{
+    border: 1px solid red;
+    
+}
