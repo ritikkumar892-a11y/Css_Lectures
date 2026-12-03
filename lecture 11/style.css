@@ -1,0 +1,87 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1{
+    border: 1px solid blue;
+    width: 800px;
+    height: 80px;
+}
+span{
+    display: inline-block;
+    border: 1px solid red;
+    width: 60px;
+    height: 40px;
+    /* margin-top: 20px; */
+    position: relative;
+    background-color: rgb(105, 231, 9);
+    text-align: center : url (http://127.0.0.1:5500/css/lecture%2011/shopping-cart%20%281%29.png);
+    /* left: 70px;
+    right: 40px;
+    bottom: 60px; */
+}
+p{
+    border: 1px solid red;
+    background-color: red;
+    display: inline-block;
+    width: 80px;
+    height: 80px;
+    color: white;
+    text-align: center;
+    font-size: 60px;
+    padding: 4px;
+    border-radius: 50%;
+    position: absolute;
+    top: 536px;
+    left: 549px;
+    /* z-index: -1; */
+    
+    /* display: none;   element delete ho jaata hai */
+    /* visibility: hidden;element sirf hide rehta hai */
+}
+#wrapper{
+    padding: 100px;
+    border: 20px solid rgb(115, 0, 255);
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+#box3{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+/* Fixed position */
+#box4{
+    position: fixed;
+    bottom: 20px;
+    /* left: 0px; */
+    right: 0px;
+}
+#box2{
+    position: sticky;
+    top: 200px;
+}
+ .boxes{
+    border: 1px solid gray;
+    height: 400px; 
+ }
+#box6{
+    position: relative;
+    left: -30px;
+    background-color: yellow;
+    z-index: -1;
+}
+#box5{
+    position: relative;
+    z-index: -1;
+}
+
+
+img{
+    border: 1px solid black;
+    position: relative;
+    
+}
